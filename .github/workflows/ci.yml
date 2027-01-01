@@ -80,7 +80,7 @@ jobs:
           touch web/dist/index.html
 
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
 
   yarnlint:
     name: Lint Frontend
