@@ -8,7 +8,7 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/gopacket/gopacket v1.8.1
 	github.com/gorilla/websocket v1.5.3
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	rsc.io/binaryregexp v0.2.0
 )
 
